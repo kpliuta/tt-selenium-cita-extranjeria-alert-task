@@ -99,7 +99,7 @@ def select_office_and_procedure(context: ScraperContext) -> None:
     if OFFICE:
         context.select_option_by_text((By.NAME, "sede"), OFFICE)
         context.random_sleep(1000, 2000)
-    context.select_option_by_text((By.NAME, "tramiteGrupo[0]"), PROCEDURE)
+    context.select_option_by_text((By.NAME, "tramiteGrupo[1]"), PROCEDURE)
     context.random_sleep(3000, 5000)
     context.driver.execute_script("envia()")
 
