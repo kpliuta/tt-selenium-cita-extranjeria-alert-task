@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- select_office_and_procedure scenario step.
+
 ## [0.1.3] - 2026-07-31
 
 ### Added
