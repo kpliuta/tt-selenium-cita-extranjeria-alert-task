@@ -65,6 +65,13 @@ optional = false
 default = ""
 
 [[property]]
+name = "nationality"
+description = "Nationality (exact dropdown text)"
+input-type = "text"
+optional = false
+default = ""
+
+[[property]]
 name = "send_screenshot"
 description = "Send screenshot on appointment found"
 input-type = "radio"

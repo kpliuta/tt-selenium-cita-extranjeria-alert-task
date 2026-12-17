@@ -27,6 +27,7 @@ a Telegram notification (and optionally a screenshot).
 | `procedure`                          | Exact procedure/tramite string from the website dropdown | Yes                    |
 | `nie`                                | Foreigner identification number (NIE)                    | Yes                    |
 | `full_name`                          | Full name as on the application                          | Yes                    |
+| `nationality`                        | Nationality (exact text from the website dropdown)       | Yes                    |
 | `send_screenshot`                    | Send screenshot on appointment found (`true`/`false`)    | Yes (default: `false`) |
 | `send_notifications_only_on_success` | Notify only when a slot is found (`true`/`false`)        | Yes (default: `true`)  |
 
