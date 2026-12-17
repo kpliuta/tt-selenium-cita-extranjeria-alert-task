@@ -44,6 +44,7 @@ OFFICE: str = _get_env("OFFICE")
 PROCEDURE: str = _get_env("PROCEDURE")
 NIE: str = _get_env("NIE")
 FULL_NAME: str = _get_env("FULL_NAME")
+NATIONALITY: str = _get_env("NATIONALITY")
 SEND_SCREENSHOT: str = _get_env("SEND_SCREENSHOT", "false")
 SEND_NOTIFICATIONS_ONLY_ON_SUCCESS: str = _get_env(
     "SEND_NOTIFICATIONS_ONLY_ON_SUCCESS", "true"
@@ -113,6 +114,8 @@ def fill_in_personal_data(context: ScraperContext) -> None:
     context.send_keys((By.NAME, "txtIdCitado"), NIE)
     context.random_sleep(1000, 2000)
     context.send_keys((By.NAME, "txtDesCitado"), FULL_NAME)
+    context.random_sleep(1000, 2000)
+    context.select_option_by_text((By.NAME, "txtPaisNac"), NATIONALITY)
     context.random_sleep(3000, 5000)
     context.driver.execute_script("envia()")
 
